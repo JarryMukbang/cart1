@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ShoppingCart-System — Demo</title>
+    <style>
+      /* Minimal black & white styling to match your site */
+      :root{--bg:#000;--fg:#fff;--muted:#9a9a9a}
+      html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;}
+      body{background:var(--bg);color:var(--fg);-webkit-font-smoothing:antialiased}
+      .container{max-width:1100px;margin:48px auto;padding:24px}
+      h1{font-weight:300;text-align:center;margin-bottom:8px}
+      .underline{width:72px;height:2px;background:var(--fg);margin:0 auto 32px}
+      .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+      .card{background:#0a0a0a;border:1px solid #111;padding:0;border-radius:12px;overflow:hidden}
+      .media{height:160px;background:#111;display:flex;align-items:center;justify-content:center}
+      .media img{width:100%;height:100%;object-fit:cover;display:block}
+      .body{padding:18px}
+      .title{font-size:16px;margin:0 0 8px;font-weight:400}
+      .desc{color:var(--muted);font-size:13px;margin:0 0 12px}
+      .row{display:flex;align-items:center;justify-content:space-between}
+      .price{font-size:18px}
+      .btn{background:#fff;color:#000;padding:8px 14px;border-radius:4px;text-decoration:none;font-weight:600}
+      @media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+      @media (max-width:600px){.grid{grid-template-columns:1fr}}
+      .note{margin-top:18px;color:var(--muted);text-align:center;font-size:13px}
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Our Products</h1>
+      <div class="underline" aria-hidden></div>
+
+      <div class="grid">
+        <!-- 6 static product cards (images use picsum placeholders) -->
+        <div class="card">
+          <div class="media"><img src="https://picsum.photos/seed/phone1/800/600" alt="Aurelia X1"></div>
+          <div class="body">
+            <div class="title">Aurelia X1</div>
+            <div class="desc">Flagship-style 6.7" display, triple camera array and long-lasting battery.</div>
+            <div class="row"><div class="price">$46.69</div><a class="btn" href="#">Add to Cart</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="media"><img src="https://picsum.photos/seed/phone2/800/600" alt="Nimbus One Pro"></div>
+          <div class="body">
+            <div class="title">Nimbus One Pro</div>
+            <div class="desc">Compact 5.8" phone with exceptional camera and fast charging.</div>
+            <div class="row"><div class="price">$148.89</div><a class="btn" href="#">Add to Cart</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="media"><img src="https://picsum.photos/seed/phone3/800/600" alt="Orion Mini"></div>
+          <div class="body">
+            <div class="title">Orion Mini</div>
+            <div class="desc">Mid-range performer with OLED screen and 120Hz refresh rate.</div>
+            <div class="row"><div class="price">$24.11</div><a class="btn" href="#">Add to Cart</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="media"><img src="https://picsum.photos/seed/phone4/800/600" alt="Vega Plus"></div>
+          <div class="body">
+            <div class="title">Vega Plus</div>
+            <div class="desc">Budget-friendly phone with sturdy build and reliable battery life.</div>
+            <div class="row"><div class="price">$150.24</div><a class="btn" href="#">Add to Cart</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="media"><img src="https://picsum.photos/seed/phone5/800/600" alt="Atlas Pro Max"></div>
+          <div class="body">
+            <div class="title">Atlas Pro Max</div>
+            <div class="desc">Pro model with advanced optics and premium materials.</div>
+            <div class="row"><div class="price">$142.42</div><a class="btn" href="#">Add to Cart</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="media"><img src="https://picsum.photos/seed/phone6/800/600" alt="Pulse Neo"></div>
+          <div class="body">
+            <div class="title">Pulse Neo</div>
+            <div class="desc">All-rounder handset with great value and strong performance.</div>
+            <div class="row"><div class="price">$64.03</div><a class="btn" href="#">Add to Cart</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="note">This is a static preview served by GitHub Pages. To run the full Laravel app you need a PHP host (Render, Fly.io, DigitalOcean, etc.).</div>
+    </div>
+  </body>
+</html>
