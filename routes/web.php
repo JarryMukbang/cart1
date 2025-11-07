@@ -5,8 +5,9 @@ use App\Models\Product;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
+    // show a small, random selection (6) of products on the homepage
     return view('products.index', [
-        'products' => Product::all()
+        'products' => Product::inRandomOrder()->limit(6)->get()
     ]);
 });
 

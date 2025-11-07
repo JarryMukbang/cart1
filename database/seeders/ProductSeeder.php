@@ -15,6 +15,21 @@ class ProductSeeder extends Seeder
      */
     public function run(): void
     {
-        Product::factory()->count(12)->create();
+        // create 6 phone-style products with names and random prices
+        $phones = [
+            'Aurelia X1',
+            'Nimbus One Pro',
+            'Orion Mini',
+            'Vega Plus',
+            'Atlas Pro Max',
+            'Pulse Neo'
+        ];
+
+        foreach ($phones as $phone) {
+            Product::create([
+                'name' => $phone,
+                'price' => rand(1999, 19999) / 100,
+            ]);
+        }
     }
 }
